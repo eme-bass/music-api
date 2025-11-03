@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Deezer</title>
+    <link rel="stylesheet" href="src/styles.css" />
+</head>
+
+<body>
+    <h1>🎵 Buscador de canciones (Deezer API)</h1>
+
+    <!-- Pestañas / Tabs -->
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="search">🔍 Buscar</button>
+        <button class="tab-btn" data-tab="top-tracks">🔥 Top Canciones</button>
+        <button class="tab-btn" data-tab="top-artists">⭐ Top Artistas</button>
+    </div>
+
+    <!-- Contenido de cada pestaña -->
+    <div class="tab-content">
+        
+        <!-- Pestaña Buscar -->
+        <div id="search" class="tab-panel active">
+            <input id="searchInput" type="text" placeholder="Escribí un artista o canción...">
+            <button id="searchBtn">Buscar</button>
+            <div id="results"></div>
+        </div>
+
+        <!-- Pestaña Top Canciones -->
+        <div id="top-tracks" class="tab-panel">
+            <h2>🔥 Canciones más escuchadas</h2>
+            <div id="topTracksResults"></div>
+        </div>
+
+        <!-- Pestaña Top Artistas -->
+        <div id="top-artists" class="tab-panel">
+            <h2>⭐ Artistas más populares</h2>
+            <div id="topArtistsResults"></div>
+        </div>
+
+    </div>
+
+    <script src="src/app.js"></script>
+</body>
+
+</html>
